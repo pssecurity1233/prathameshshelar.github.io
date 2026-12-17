@@ -21,3 +21,11 @@ Clone the repository and open `index.html` in a browser, or serve the directory 
 ## Connect
 
 [GitHub profile](https://github.com/pssecurity1233)
+
+## Contribute
+
+**First task** · Check the six repository links and the two project summaries at mobile and desktop widths. Include viewport sizes with layout feedback.
+
+[Check existing issues](https://github.com/pssecurity1233/prathameshshelar.github.io/issues) before opening a report. Include the environment, steps to reproduce, expected result and observed result. Omit credentials, personal records and confidential findings.
+
+For a pull request, use a focused branch, describe the change and include the checks you ran. Keep unrelated formatting changes separate.
